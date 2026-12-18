@@ -1,0 +1,9 @@
+{
+  "outputs/pictures_traffic_lights/frame_000001/tl_debug_000001_tl1.jpg": "circle",
+  "outputs/pictures_traffic_lights/frame_000002/tl_debug_000002_tl1.jpg": "circle",
+  "outputs/pictures_traffic_lights/frame_000002/tl_debug_000002_tl2.jpg": "circle",
+  "outputs/pictures_traffic_lights/frame_000003/tl_debug_000003_tl0.jpg": "down_arrow",
+  "outputs/pictures_traffic_lights/frame_000003/tl_debug_000003_tl1.jpg": "down_arrow",
+  "outputs/pictures_traffic_lights/frame_000005/tl_debug_000005_tl0.jpg": "straight",
+  "outputs/pictures_traffic_lights/frame_000005/tl_debug_000005_tl1.jpg": "straight"
+}

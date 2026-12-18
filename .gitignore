@@ -1,0 +1,16 @@
+venv/
+P3Data/
+tmp/
+*.pt*
+Code/outputs
+*__pycache__*
+
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/

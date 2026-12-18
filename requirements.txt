@@ -1,0 +1,40 @@
+# ── Core numeric / image ──────────────────────────────────────────────────────
+numpy
+opencv-python
+Pillow
+scipy
+matplotlib
+
+# ── Deep learning runtime ─────────────────────────────────────────────────────
+# Install torch separately with the correct CUDA wheel from https://pytorch.org
+# e.g.: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+torch
+torchvision
+torchaudio
+
+# ── Object detection ──────────────────────────────────────────────────────────
+ultralytics          # YOLOv8 / YOLOv11
+
+# ── Depth estimation ─────────────────────────────────────────────────────────
+transformers         # HuggingFace – hosts Depth Anything V2
+huggingface_hub
+accelerate
+
+# ── Lane detection ────────────────────────────────────────────────────────────
+# UFLD (Ultra-Fast Lane Detection) — uses PyTorch + torchvision (above).
+# Weights auto-download on first run.  Manual fallback:
+#   pip install gdown && gdown 1WCYyur5ZaWczH15ecmeDG1vuMlpVB0NP -O Code/models/tusimple_18.pth
+
+# ── Vehicle-type secondary classifier ────────────────────────────────────────
+# ONNX Runtime is used to run the NVIDIA VehicleTypeNet ONNX model.
+# Use onnxruntime-gpu instead for CUDA-accelerated inference:
+#   pip install onnxruntime-gpu
+onnxruntime
+
+# ── Sign detection (OCR) ──────────────────────────────────────────────────────
+easyocr              # reads speed values from sign crops
+
+# ── Utilities ────────────────────────────────────────────────────────────────
+tqdm                 # progress bars
+pyyaml               # config files
+requests             # model weight downloads
